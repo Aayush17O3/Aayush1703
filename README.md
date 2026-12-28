@@ -1,4 +1,4 @@
-<h1 align="left">Hi, I'm Aayush Mishra
+<h1 align="left">Hi, I'm Aayush Mishra</h1>
 
 - **Studying:** B.Tech in Computer Science & Engineering (Class of 2030), Silicon University, Odisha
 - **Currently Learning:** Data Structures & Algorithms, C, Python, and Git
